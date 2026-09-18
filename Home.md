@@ -1,6 +1,6 @@
 # CourseScope Engineering Wiki
 
-CourseScope is a role-scoped learning analytics dashboard built with Next.js, NestJS, and PostgreSQL. This wiki explains the engineering decisions and AI-first delivery process behind the public repository.
+CourseScope is a role-scoped learning analytics dashboard built with Next.js, NestJS, Prisma, and PostgreSQL. Its dashboard combines revenue, revenue per learner, completion, drop rate, and rating while enforcing region scope in the API. This wiki explains the engineering decisions and AI-first delivery process behind the public repository.
 
 ## Start here
 
@@ -17,4 +17,3 @@ CourseScope is a role-scoped learning analytics dashboard built with Next.js, Ne
 - Delivery epic: [Issue 1](https://github.com/Eshan-Mishra/course-scope-dashboard/issues/1)
 
 The README is the operational runbook. This wiki is the durable reasoning and incident-learning layer.
-

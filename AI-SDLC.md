@@ -16,7 +16,8 @@ AI is a reviewed collaborator, not the source of truth.
 
 An early exploratory aggregation filtered to completed enrollments and divided by the already-filtered set, falsely producing 100% completion in every region. Independent raw status counts exposed the error. The implementation calculates completed and total counts independently in PostgreSQL, and the README records known totals for regression review.
 
+The persistence draft was also reduced from TypeORM boilerplate to Prisma: one readable schema, one final SQL migration, one injected client, and one repeatable seed. Parameterized SQL remains where grouped analytics and database constraints are clearer than ORM abstractions.
+
 ## Review evidence
 
 Pull requests must link the planning issue and any ADR/RCA reviewed, state where AI helped, name a human correction or challenge, and include verification evidence.
-
